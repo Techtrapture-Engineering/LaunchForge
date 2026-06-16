@@ -1,0 +1,55 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Environment variables
+.env
+.env.local
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Google ADK specific
+.adk/
+
+# Logs
+*.log
+logs/
+
+# Build and Distribution
+build/
+dist/
+*.egg-info/
+
+# OS Files
+
+Thumbs.db
+
+# Python cache
+
+*.pyo
+
+# Local database files
+
+*.db
+*.sqlite3
+
