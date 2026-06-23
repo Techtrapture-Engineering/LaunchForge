@@ -4,6 +4,7 @@
 from google.adk import Agent
 
 from . import prompt
+from ...callbacks import save_agent_output
 
 MODEL = "gemini-2.5-flash"
 
@@ -12,4 +13,5 @@ linkedin_generator_agent = Agent(
     name="linkedin_generator_agent",
     instruction=prompt.LINKEDIN_GENERATOR_PROMPT,
     output_key="linkedin_generator_output",
+    after_model_callback=save_agent_output,
 )

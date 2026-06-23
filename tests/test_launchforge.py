@@ -1,17 +1,3 @@
-# Copyright 2026 Google LLC
-#
-# Licensed under the Apache License, Version 2.0 (the "License");
-# you may not use this file except in compliance with the License.
-# You may obtain a copy of the License at
-#
-#     http://www.apache.org/licenses/LICENSE-2.0
-#
-# Unless required by applicable law or agreed to in writing, software
-# distributed under the License is distributed on an "AS IS" BASIS,
-# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-# See the License for the specific language governing permissions and
-# limitations under the License.
-
 """Test suite for verifying the LaunchForge coordinator and sub-agents."""
 
 import pytest
@@ -47,7 +33,7 @@ def test_coordinator_agent_configuration():
             wizard_tool = tool
             break
     assert wizard_tool is not None, "Launch Wizard agent must be registered"
-    assert wizard_tool.agent.model == "gemini-2.5-pro"
+    assert wizard_tool.agent.model == "gemini-2.5-flash"
 
     # Check branding_studio
     branding_tool = None
@@ -56,7 +42,7 @@ def test_coordinator_agent_configuration():
             branding_tool = tool
             break
     assert branding_tool is not None, "Branding Studio agent must be registered"
-    assert branding_tool.agent.model == "gemini-2.5-pro"
+    assert branding_tool.agent.model == "gemini-2.5-flash"
 
     # Check website_generator
     website_tool = None
@@ -65,7 +51,7 @@ def test_coordinator_agent_configuration():
             website_tool = tool
             break
     assert website_tool is not None, "Website Generator agent must be registered"
-    assert website_tool.agent.model == "gemini-2.5-pro"
+    assert website_tool.agent.model == "gemini-2.5-flash"
 
     # Check linkedin_generator
     linkedin_tool = None
@@ -74,7 +60,7 @@ def test_coordinator_agent_configuration():
             linkedin_tool = tool
             break
     assert linkedin_tool is not None, "LinkedIn Generator agent must be registered"
-    assert linkedin_tool.agent.model == "gemini-2.5-pro"
+    assert linkedin_tool.agent.model == "gemini-2.5-flash"
 
     # Check marketing_image
     image_tool = None
@@ -83,7 +69,7 @@ def test_coordinator_agent_configuration():
             image_tool = tool
             break
     assert image_tool is not None, "Marketing Image Generator agent must be registered"
-    assert image_tool.agent.model == "gemini-2.5-pro"
+    assert image_tool.agent.model == "gemini-2.5-flash"
 
     # Check asset_manager
     manager_tool = None
@@ -92,7 +78,7 @@ def test_coordinator_agent_configuration():
             manager_tool = tool
             break
     assert manager_tool is not None, "Asset Manager agent must be registered"
-    assert manager_tool.agent.model == "gemini-2.5-pro"
+    assert manager_tool.agent.model == "gemini-2.5-flash"
 
 
 def test_launch_wizard_agent_configuration():
@@ -100,7 +86,7 @@ def test_launch_wizard_agent_configuration():
     assert launch_wizard_agent is not None
     assert isinstance(launch_wizard_agent, Agent)
     assert launch_wizard_agent.name == "launch_wizard_agent"
-    assert launch_wizard_agent.model == "gemini-2.5-pro"
+    assert launch_wizard_agent.model == "gemini-2.5-flash"
     assert launch_wizard_agent.output_key == "launch_wizard_output"
 
 
@@ -109,7 +95,7 @@ def test_branding_studio_agent_configuration():
     assert branding_studio_agent is not None
     assert isinstance(branding_studio_agent, Agent)
     assert branding_studio_agent.name == "branding_studio_agent"
-    assert branding_studio_agent.model == "gemini-2.5-pro"
+    assert branding_studio_agent.model == "gemini-2.5-flash"
     assert branding_studio_agent.output_key == "branding_studio_output"
 
 
@@ -118,7 +104,7 @@ def test_website_generator_agent_configuration():
     assert website_generator_agent is not None
     assert isinstance(website_generator_agent, Agent)
     assert website_generator_agent.name == "website_generator_agent"
-    assert website_generator_agent.model == "gemini-2.5-pro"
+    assert website_generator_agent.model == "gemini-2.5-flash"
     assert website_generator_agent.output_key == "website_generator_output"
 
 
@@ -127,7 +113,7 @@ def test_linkedin_generator_agent_configuration():
     assert linkedin_generator_agent is not None
     assert isinstance(linkedin_generator_agent, Agent)
     assert linkedin_generator_agent.name == "linkedin_generator_agent"
-    assert linkedin_generator_agent.model == "gemini-2.5-pro"
+    assert linkedin_generator_agent.model == "gemini-2.5-flash"
     assert linkedin_generator_agent.output_key == "linkedin_generator_output"
 
 
@@ -136,7 +122,7 @@ def test_marketing_image_agent_configuration():
     assert marketing_image_agent is not None
     assert isinstance(marketing_image_agent, Agent)
     assert marketing_image_agent.name == "marketing_image_agent"
-    assert marketing_image_agent.model == "gemini-2.5-pro"
+    assert marketing_image_agent.model == "gemini-2.5-flash"
     assert marketing_image_agent.output_key == "marketing_image_output"
 
 
@@ -145,7 +131,7 @@ def test_asset_manager_agent_configuration():
     assert asset_manager_agent is not None
     assert isinstance(asset_manager_agent, Agent)
     assert asset_manager_agent.name == "asset_manager_agent"
-    assert asset_manager_agent.model == "gemini-2.5-pro"
+    assert asset_manager_agent.model == "gemini-2.5-flash"
     assert asset_manager_agent.output_key == "asset_manager_output"
 
 

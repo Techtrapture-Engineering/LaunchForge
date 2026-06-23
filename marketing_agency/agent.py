@@ -28,7 +28,7 @@ marketing_coordinator = LlmAgent(
         "by delegating to Launch Wizard and other future marketing agents."
     ),
     instruction=prompt.COORDINATOR_PROMPT,
-    after_agent_callback=save_agent_output,
+    after_model_callback=save_agent_output,
     tools=[
     AgentTool(agent=launch_wizard_agent),
     AgentTool(agent=branding_studio_agent),
