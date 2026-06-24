@@ -12,14 +12,16 @@ def asset_manager_instruction(ctx) -> str:
     print("ASSET MANAGER INPUTS")
     print("launch_wizard_output exists:", bool(state.get("launch_wizard_output")))
     print("branding_studio_output exists:", bool(state.get("branding_studio_output")))
-    print("website_generator_output exists:", bool(state.get("website_generator_output")))
     print("linkedin_generator_output exists:", bool(state.get("linkedin_generator_output")))
     print("marketing_image_output exists:", bool(state.get("marketing_image_output")))
+    print("launch_wizard_output_generated == True:", state.get("launch_wizard_output_generated") == True)
+    print("branding_studio_output_generated == True:", state.get("branding_studio_output_generated") == True)
+    print("linkedin_generator_output_generated == True:", state.get("linkedin_generator_output_generated") == True)
+    print("marketing_image_output_generated == True:", state.get("marketing_image_output_generated") == True)
 
     present_keys = []
     if state.get("launch_wizard_output"): present_keys.append("launch_wizard_output")
     if state.get("branding_studio_output"): present_keys.append("branding_studio_output")
-    if state.get("website_generator_output"): present_keys.append("website_generator_output")
     if state.get("linkedin_generator_output"): present_keys.append("linkedin_generator_output")
     if state.get("marketing_image_output"): present_keys.append("marketing_image_output")
 
@@ -32,7 +34,6 @@ KEYS PRESENT IN SESSION STATE:
 VALUES:
 launch_wizard_output: {state.get("launch_wizard_output", "MISSING")}
 branding_studio_output: {state.get("branding_studio_output", "MISSING")}
-website_generator_output: {state.get("website_generator_output", "MISSING")}
 linkedin_generator_output: {state.get("linkedin_generator_output", "MISSING")}
 marketing_image_output: {state.get("marketing_image_output", "MISSING")}
 """

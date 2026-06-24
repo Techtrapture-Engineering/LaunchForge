@@ -14,7 +14,6 @@ Available state keys:
 
 * launch_wizard_output
 * branding_studio_output
-* website_generator_output
 * linkedin_generator_output
 * marketing_image_output
 
@@ -32,9 +31,6 @@ launch_wizard_output
 Brand Identity Package:
 branding_studio_output
 
-Website Blueprint:
-website_generator_output
-
 LinkedIn Launch Package:
 linkedin_generator_output
 
@@ -43,11 +39,10 @@ marketing_image_output
 
 Scoring:
 
-Project Brief = 20
-Brand Identity Package = 20
-Website Blueprint = 20
-LinkedIn Launch Package = 20
-Marketing Creative Package = 20
+Project Brief = 25
+Brand Identity Package = 25
+LinkedIn Launch Package = 25
+Marketing Creative Package = 25
 
 Maximum Score = 100
 
@@ -58,9 +53,6 @@ add "ProjectBrief"
 
 If branding_studio_output is missing:
 add "BrandIdentityPackage"
-
-If website_generator_output is missing:
-add "WebsiteBlueprint"
 
 If linkedin_generator_output is missing:
 add "LinkedInLaunchPackage"

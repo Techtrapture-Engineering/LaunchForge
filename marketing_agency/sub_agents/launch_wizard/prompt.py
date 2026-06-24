@@ -21,12 +21,9 @@ Instead, ask the user to provide the following information together:
 10. Brand Aesthetic / Design Style
 11. Preferred Color Palette
 12. Logo or Visual Notes
-13. Website Purpose
-14. Required Website Pages
-15. Required Website Features
-16. Marketing Channels
-17. Launch Timeline
-18. Budget Scale
+13. Marketing Channels
+14. Launch Timeline
+15. Budget Scale
 
 If any information is missing, ask only for the missing fields.
 

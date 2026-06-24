@@ -30,13 +30,14 @@ marketing_coordinator = LlmAgent(
     instruction=prompt.COORDINATOR_PROMPT,
     after_model_callback=save_agent_output,
     tools=[
-    AgentTool(agent=launch_wizard_agent),
-    AgentTool(agent=branding_studio_agent),
-    AgentTool(agent=website_generator_agent),
-    AgentTool(agent=linkedin_generator_agent),
-    AgentTool(agent=marketing_image_agent),
-    AgentTool(agent=asset_manager_agent),
-]
+        AgentTool(agent=launch_wizard_agent),
+        AgentTool(agent=branding_studio_agent),
+        # Website Generator temporarily disabled for MVP stabilization
+        # AgentTool(agent=website_generator_agent),
+        AgentTool(agent=linkedin_generator_agent),
+        AgentTool(agent=marketing_image_agent),
+        AgentTool(agent=asset_manager_agent),
+    ]
 )
 
 root_agent = marketing_coordinator  

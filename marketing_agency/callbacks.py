@@ -57,7 +57,7 @@ def save_agent_output(*args, **kwargs):
 
         if output_key:
             print("SAVED:", output_key)
-            print("OUTPUT LENGTH:", len(str(output_data)))
+            print(f"OUTPUT LENGTH: {len(output_data)}")
             
             state[output_key] = output_data
             state[f"{output_key}_generated"] = True
