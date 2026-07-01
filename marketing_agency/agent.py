@@ -36,7 +36,8 @@ marketing_coordinator = LlmAgent(
         # AgentTool(agent=website_generator_agent),
         AgentTool(agent=linkedin_generator_agent),
         AgentTool(agent=marketing_image_agent),
-        AgentTool(agent=asset_manager_agent),
+        # Asset Manager validation replaced by LaunchValidationService
+        # AgentTool(agent=asset_manager_agent),
     ]
 )
 

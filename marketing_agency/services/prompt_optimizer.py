@@ -5,16 +5,19 @@ class PromptOptimizer:
     def __init__(self):
         self.quality_modifiers = {
             "standard": (
-                "high quality, professional photography, clean composition"
+                "high quality, professional photography, clean composition, good lighting, "
+                "sharp focus, DSLR camera"
             ),
             "premium": (
-                "professional marketing quality, highly detailed, photorealistic, "
-                "cinematic lighting, 8k resolution, commercial photography"
+                "premium product photography, highly detailed, photorealistic, "
+                "cinematic lighting, 8k resolution, commercial advertising photography, "
+                "shot on 85mm lens, shallow depth of field, render quality"
             ),
             "enterprise": (
-                "award-winning advertising quality, hyper-realistic, masterful "
-                "composition, volumetric lighting, shot on 35mm lens, pristine "
-                "quality, 8k resolution, ultra-detailed"
+                "award-winning composition, Apple keynote style, commercial campaign, "
+                "hyper-realistic, masterful composition, volumetric lighting, shot on 35mm lens, "
+                "pristine quality, 8k resolution, ultra-detailed, professional camera, "
+                "advertising photography, perfect lighting, maximum depth of field"
             ),
         }
 
@@ -61,9 +64,10 @@ class PromptOptimizer:
 
     def generate_negative_prompt(self) -> str:
         return (
-            "blurry, watermark, distorted text, bad anatomy, low quality, "
-            "cropped, pixelated, duplicate, ugly, poorly drawn, out of frame, "
-            "extra limbs, malformed hands, artifacts, noisy background"
+            "text artifacts, distorted hands, cropped objects, watermarks, logos, "
+            "duplicate products, blurry images, bad anatomy, low quality, "
+            "pixelated, ugly, poorly drawn, out of frame, extra limbs, "
+            "malformed hands, artifacts, noisy background"
         )
 
     def apply_brand_guidelines(

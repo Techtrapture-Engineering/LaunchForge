@@ -4,7 +4,7 @@ from .base_storage import BaseStorage
 class LocalStorage(BaseStorage):
     """
     Local filesystem storage implementation.
-    Prepares LaunchForge to save generated images locally during MVP.
+    Supports both raw bytes and Vertex AI Image objects.
     """
 
     def __init__(self, base_dir: str = "generated_assets"):
@@ -16,9 +16,18 @@ class LocalStorage(BaseStorage):
             file_id = f"{file_id}.{extension}"
         return self.base_dir / file_id
 
-    def save(self, file_id: str, data: bytes, extension: str = "png") -> str:
+    def save(self, file_id: str, data: any, extension: str = "png") -> str:
         file_path = self._get_path(file_id, extension)
-        file_path.write_bytes(data)
+        
+        if hasattr(data, "save"):
+            # It's a Vertex AI Image object
+            data.save(location=str(file_path.absolute()))
+        elif isinstance(data, bytes):
+            # It's raw byte data
+            file_path.write_bytes(data)
+        else:
+            raise ValueError(f"Unsupported data type for LocalStorage: {type(data)}")
+            
         return str(file_path.absolute())
 
     def load(self, file_id: str) -> bytes:
@@ -34,5 +43,5 @@ class LocalStorage(BaseStorage):
             return True
         return False
 
-    def exists(self, file_id: str) -> bool:
-        return self._get_path(file_id).exists()
+    def exists(self, file_id: str, extension: str = "png") -> bool:
+        return self._get_path(file_id, extension).exists()

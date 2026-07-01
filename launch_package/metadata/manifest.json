@@ -1,0 +1,39 @@
+{
+  "project": "LaunchForge Project",
+  "generated": "2026-06-29T03:16:18.568655",
+  "provider": "Imagen",
+  "version": "1.0",
+  "assets": [
+    {
+      "asset_id": "test_callback_hero_1782683165",
+      "asset_type": "Hero Banner",
+      "platform": "Website",
+      "title": "FitGenie Main Hero",
+      "priority": "high",
+      "aspect_ratio": "16:9",
+      "style_profile": "startup",
+      "quality_level": "premium",
+      "prompt": "Athletic woman stretching outdoors Style direction: vibrant, innovative, collaborative workspace atmosphere, warm sunlight, energetic composition. Quality requirements: premium product photography, highly detailed, photorealistic, cinematic lighting, 8k resolution, commercial advertising photography, shot on 85mm lens, shallow depth of field, render quality.",
+      "negative_prompt": "text artifacts, distorted hands, cropped objects, watermarks, logos, duplicate products, blurry images, bad anatomy, low quality, pixelated, ugly, poorly drawn, out of frame, extra limbs, malformed hands, artifacts, noisy background",
+      "brand_guidelines": {},
+      "generation_status": "completed",
+      "base_prompt": "Athletic woman stretching outdoors",
+      "image_url": "images/website/cache_91f9fe1c39c5f93037369a6d8429235f2ef67129dce05389e8882cc2d6a36444.png",
+      "generation_metadata": {
+        "provider": "imagen",
+        "model": "publishers/google/models/imagen-4.0-fast-generate-001",
+        "status": "completed",
+        "generated_at": "2026-06-29T03:16:18.554582",
+        "generation_time_ms": 6068,
+        "retry_count": 0,
+        "cache_status": "miss",
+        "prompt_hash": "91f9fe1c39c5f93037369a6d8429235f2ef67129dce05389e8882cc2d6a36444",
+        "image_width": 1408,
+        "image_height": 768,
+        "file_size_bytes": 1470925,
+        "storage_path": "C:\\Users\\rohit\\OneDrive\\Desktop\\TECHTRAPTURE\\LaunchForge\\generated_assets\\cache_91f9fe1c39c5f93037369a6d8429235f2ef67129dce05389e8882cc2d6a36444.png",
+        "storage_backend": "local"
+      }
+    }
+  ]
+}

@@ -47,7 +47,9 @@ PHASE 5:
 marketing_image_agent executes.
 
 PHASE 6:
-asset_manager_agent executes.
+Python Validation Service executes.
+Display final launch package.
+Do not ask Asset Manager to determine missing assets.
 
 CRITICAL DATA FLOW RULES
 
@@ -72,7 +74,9 @@ When downstream agents are running, show only:
 
 Generating final launch package...
 
-Display ONLY final AssetManagerPackage.
+Then return state["asset_manager_output"]
+
+No additional LLM reasoning.
 
 Never display intermediate JSON.
 
